@@ -33,7 +33,7 @@ const ConsultationSection = () => {
           <div className="absolute inset-0 bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 blur-3xl opacity-50 -z-10" />
           
           {/* Glass card container */}
-          <div className="glass-card overflow-hidden shadow-glow">
+          <div className="glass-card overflow-visible shadow-glow">
             {/* Light background for form readability */}
             <div className="bg-white dark:bg-white rounded-2xl">
               <iframe
